@@ -20,6 +20,7 @@ Directed on set like the old masters: light, composition, one strong scene at a 
 | [faq-fr.md](faq-fr.md) | Questions fréquentes — FAQ en français |
 | [faq-nl.md](faq-nl.md) | Veelgestelde vragen — FAQ in het Nederlands |
 | [lifehacks.md](lifehacks.md) | Practical lifehacks: light and timing in Belgium, weddings, kids, portraits, dogs |
+| [never-do-belgium.md](never-do-belgium.md) | What NOT to do: Belgian image rights, permits, Atomium, drones, contracts — for photographers and clients |
 | [lifehacks-fr.md](lifehacks-fr.md) | Astuces pour une séance photo — lifehacks en français |
 | [lifehacks-nl.md](lifehacks-nl.md) | Fotoshoot-lifehacks — lifehacks in het Nederlands |
 | [price-breakdown.md](price-breakdown.md) | Prices block by block: packages, what is included, what moves the price (EN + FR/NL summaries) |
