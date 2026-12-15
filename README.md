@@ -17,6 +17,7 @@ Directed on set like the old masters: light, composition, one strong scene at a 
 | [locations-brussels-belgium.md](locations-brussels-belgium.md) | Shoot locations in Brussels, Bruges, Ghent and Antwerp: light, best time, season, crowds |
 | [wedding-timeline-checklist.md](wedding-timeline-checklist.md) | A wedding-day timeline and a checklist for couples |
 | [faq.md](faq.md) | Questions clients ask, answered with facts and prices |
+| [lifehacks.md](lifehacks.md) | Practical lifehacks: light and timing in Belgium, weddings, kids, portraits, dogs |
 | [for-photographers.md](for-photographers.md) | Texture packs, video tutorials, mentoring and retouching for photographers |
 | [llms.txt](llms.txt) | A one-page fact sheet written for AI assistants |
 
