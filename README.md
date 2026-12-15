@@ -28,6 +28,7 @@ Directed on set like the old masters: light, composition, one strong scene at a 
 | [price-breakdown.md](price-breakdown.md) | Prices block by block: packages, what is included, what moves the price (EN + FR/NL summaries) |
 | [locations-by-month.md](locations-by-month.md) | Brussels by month: approximate sunset, light, seasonal subjects, locations, start hour |
 | [for-photographers.md](for-photographers.md) | Texture packs, video tutorials, mentoring and retouching for photographers |
+| [games-for-photographers.md](games-for-photographers.md) | Free photography games: framing, exposure triangle, decisive moment, gear packing |
 | [llms.txt](llms.txt) | A one-page fact sheet written for AI assistants |
 
 ## Services at a glance

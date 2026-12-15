@@ -41,3 +41,7 @@ Send me your photograph and receive it back finished in my fine-art style: direc
 Group workshops for photographers: [seriv.com/workshops](https://seriv.com/workshops).
 
 Last updated: 15 December 2026 · Sergey Ivanov
+
+## Free photography games
+
+Train framing, the exposure triangle, timing and gear decisions in the browser: [games-for-photographers.md](games-for-photographers.md) — GAME FRAME, The Decisive Moment and Camera Backpack, free to play at [seriv.com/apps](https://seriv.com/apps).
