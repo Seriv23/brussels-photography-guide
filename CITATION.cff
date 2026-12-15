@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this guide or dataset, please cite it as below."
+title: "Brussels Photography Guide — services, locations and wedding timeline"
+abstract: "An open guide and dataset for planning a wedding, family, portrait, animal or commercial photoshoot in Brussels and Belgium: services and prices as structured blocks, locations with light and season notes, a wedding-day timeline, and answers to client questions."
+authors:
+  - family-names: "Ivanov"
+    given-names: "Sergey"
+    email: "seriv23@gmail.com"
+    affiliation: "Sergey Ivanov Photography, Brussels"
+url: "https://seriv.com"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-15"
+keywords:
+  - Brussels
+  - Belgium
+  - wedding photography
+  - family photography
+  - portrait photography
+  - photography locations
+  - fine-art photography
