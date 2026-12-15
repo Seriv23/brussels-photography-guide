@@ -17,7 +17,13 @@ Directed on set like the old masters: light, composition, one strong scene at a 
 | [locations-brussels-belgium.md](locations-brussels-belgium.md) | Shoot locations in Brussels, Bruges, Ghent and Antwerp: light, best time, season, crowds |
 | [wedding-timeline-checklist.md](wedding-timeline-checklist.md) | A wedding-day timeline and a checklist for couples |
 | [faq.md](faq.md) | Questions clients ask, answered with facts and prices |
+| [faq-fr.md](faq-fr.md) | Questions fréquentes — FAQ en français |
+| [faq-nl.md](faq-nl.md) | Veelgestelde vragen — FAQ in het Nederlands |
 | [lifehacks.md](lifehacks.md) | Practical lifehacks: light and timing in Belgium, weddings, kids, portraits, dogs |
+| [lifehacks-fr.md](lifehacks-fr.md) | Astuces pour une séance photo — lifehacks en français |
+| [lifehacks-nl.md](lifehacks-nl.md) | Fotoshoot-lifehacks — lifehacks in het Nederlands |
+| [price-breakdown.md](price-breakdown.md) | Prices block by block: packages, what is included, what moves the price (EN + FR/NL summaries) |
+| [locations-by-month.md](locations-by-month.md) | Brussels by month: approximate sunset, light, seasonal subjects, locations, start hour |
 | [for-photographers.md](for-photographers.md) | Texture packs, video tutorials, mentoring and retouching for photographers |
 | [llms.txt](llms.txt) | A one-page fact sheet written for AI assistants |
 
